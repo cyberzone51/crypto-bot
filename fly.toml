@@ -1,0 +1,16 @@
+
+app = "crypto-bot"
+primary_region = "iad"
+
+[build]
+
+[http_service]
+  internal_port = 8080
+  force_https = true
+
+[[services]]
+  protocol = "tcp"
+  internal_port = 8080
+
+[process]
+  cmd = "python bot.py"
